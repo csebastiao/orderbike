@@ -1,4 +1,4 @@
-# OrderBike
+# The Trade-Off between Directness and Coverage in Transport Network Growth
 
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)
@@ -7,9 +7,7 @@
 
 OrderBike aims to find an optimal order of construction for a bicycle network plan. Optimality is based on the political or moral choice of what aspect to prioritize in the growth strategy. This choice needs to be translated into a network metric.
 
-This source code has been used in the scientific paper [*The Trade-Off between Directness and Coverage in Transport Network Growth*](https://arxiv.org/abs/2507.13005) by Clément Sebastiao, Anastassia Vybornova, Ane Rahbek Vierø, Luca Maria Aiello, and Michael Szell.
-
-**Preprint**: [arXiv:2507.13005](https://arxiv.org/abs/2507.13005)  
+This source code has been used in the scientific paper [*The Trade-Off between Directness and Coverage in Transport Network Growth*](https://doi.org/10.1007/s41109-026-00792-5) by Clément Sebastiao, Anastassia Vybornova, Ane Rahbek Vierø, Luca Maria Aiello, and Michael Szell.
 
 ## Bikeplanpic
 
@@ -25,13 +23,7 @@ First clone the repository in the folder of your choosing:
 git clone https://github.com/csebastiao/orderbike.git
 ```
 
-Locate yourself within the cloned folder, and create a new virtual environment. You can either create a new virtual environment then install the necessary dependencies with `pip` using the `requirements.txt` file:
-
-```
-pip install -r requirements.txt
-```
-
-Or create a new environment with the dependencies with `conda` or `mamba` using the `environment.yml` file:
+Create a new environment with the dependencies with `conda` or `mamba` using the `environment.yml` file:
 
 ```
 mamba env create -f environment.yml
@@ -87,6 +79,6 @@ The `rankingname` function needs to return a list of edges in descending order.
 ## Credits
 
 Please cite as: 
->C. Sebastiao, A. Vybornova, A.R. Vierø, L.M. Aiello, M. Szell. The Trade-Off between Directness and Coverage in Transport Network Growth. arXiv preprint arXiv:2507.13005 (2025)
+>Sebastiao, C., Vybornova, A., Vierø, A.R. et al. The trade-off between directness and coverage in transport network growth. Appl Netw Sci 11, 34 (2026). https://doi.org/10.1007/s41109-026-00792-5
 
-Development of OrderBike was supported by the Horizon Europe grant JUST STREETS (Grant agreement ID: 101104240).
+Development of OrderBike was supported by the Horizon Europe grant JUST STREETS (Grant agreement ID: [101104240](https://cordis.europa.eu/project/id/101104240)).
